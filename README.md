@@ -7,7 +7,7 @@ A modern, full-stack e-commerce application built with the **MERN** stack (Mongo
 ---
 
 ## Features
-
+ 
 **Customer-facing**
 - Browse products by collection, category, size, and color
 - Product detail pages with image galleries
